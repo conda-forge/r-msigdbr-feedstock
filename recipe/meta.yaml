@@ -1,4 +1,4 @@
-{% set version = "26.1.1" %}
+{% set version = "26.2.0" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/msigdbr_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/msigdbr/msigdbr_{{ version }}.tar.gz
-  sha256: b66ffc38bde56230da60f6d9af3dd363d0cb7a0b4b7693e5001c3634cb5eb58f
+  sha256: cddcdf979b046229dbd5e1818f245e8aacdb8a52826283fc95f079c6dbc22d26
 
 build:
   number: 0
